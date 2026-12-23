@@ -2,7 +2,7 @@
   "Minecraft Spigot": {
     "marketplace": {
       "repository_url": "https://github.com/quintindunn/MinecraftSpigotQuickServe.git",
-      "sha256": "9ceb2c5fecdc9ea8e904c041f60709bf1957833ae564cf018aa9dfbe907df5c9",
+      "sha256": "26a60d3a79a92be6922ff093240953d06ae0db174f9e0bfc1f1faaf20b17351d",
       "commit": "73c1dbe0707eb3a6ace4596d1071eebddafeae05"
     }
   }
