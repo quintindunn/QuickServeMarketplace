@@ -1,6 +1,29 @@
 {
   "Minecraft Spigot": {
     "marketplace": {
+      "image-carousel-sources": [
+        "https://github.com/quintindunn/MinecraftSpigotQuickServe/blob/main/marketplace/picsum_188_1920_1080.jpg.jpg?raw=true",
+        "https://github.com/quintindunn/MinecraftSpigotQuickServe/blob/main/marketplace/picsum_256_1920_1080.jpg?raw=true",
+        "https://github.com/quintindunn/MinecraftSpigotQuickServe/blob/main/marketplace/picsum_34_1920_1080.jpg?raw=true",
+        "https://github.com/quintindunn/MinecraftSpigotQuickServe/blob/main/marketplace/picsum_723_1920_1080.jpg?raw=true",
+        "https://github.com/quintindunn/MinecraftSpigotQuickServe/blob/main/marketplace/picsum_961_1920_1080.jpg?raw=true"
+      ],
+      "image-carousel-hashes": [
+
+      ],
+      "tags": ["minecraft", "modded", "spigot"],
+      "authors": [
+        {
+          "name": "Quintin Dunn",
+          "website": "https://github.com/quintindunn"
+        }
+      ],
+      "title": "Minecraft Spigot Server Generator",
+      "description": "Create Minecraft Spigot servers with one click!",
+      "issues-link": "https://github.com/quintindunn/minecraftSpigotQuickServe/issues",
+      "license-link": "https://raw.githubusercontent.com/quintindunn/MinecraftSpigotQuickServe/refs/heads/main/LICENSE.md"
+    },
+    "meta": {
       "repository_url": "https://github.com/quintindunn/MinecraftSpigotQuickServe.git",
       "sha256": "26a60d3a79a92be6922ff093240953d06ae0db174f9e0bfc1f1faaf20b17351d",
       "commit": "73c1dbe0707eb3a6ace4596d1071eebddafeae05"
