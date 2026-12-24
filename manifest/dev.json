@@ -24,6 +24,7 @@
         }
       ],
       "tags": ["minecraft", "modded", "spigot"],
+      "is-official": true,
       "authors": [
         {
           "name": "Quintin Dunn",
