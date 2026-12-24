@@ -2,11 +2,26 @@
   "Minecraft Spigot": {
     "marketplace": {
       "image-carousel-sources": [
-        "https://github.com/quintindunn/MinecraftSpigotQuickServe/blob/main/marketplace/picsum_188_1920_1080.jpg.jpg?raw=true",
-        "https://github.com/quintindunn/MinecraftSpigotQuickServe/blob/main/marketplace/picsum_256_1920_1080.jpg?raw=true",
-        "https://github.com/quintindunn/MinecraftSpigotQuickServe/blob/main/marketplace/picsum_34_1920_1080.jpg?raw=true",
-        "https://github.com/quintindunn/MinecraftSpigotQuickServe/blob/main/marketplace/picsum_723_1920_1080.jpg?raw=true",
-        "https://github.com/quintindunn/MinecraftSpigotQuickServe/blob/main/marketplace/picsum_961_1920_1080.jpg?raw=true"
+        {
+          "url": "https://github.com/quintindunn/MinecraftSpigotQuickServe/blob/main/marketplace/picsum_188_1920_1080.jpg.jpg?raw=true",
+          "sha256": ""
+        },
+        {
+          "url": "https://github.com/quintindunn/MinecraftSpigotQuickServe/blob/main/marketplace/picsum_256_1920_1080.jpg?raw=true",
+          "sha256": ""
+        },
+        {
+          "url": "https://github.com/quintindunn/MinecraftSpigotQuickServe/blob/main/marketplace/picsum_34_1920_1080.jpg?raw=true",
+          "sha256": ""
+        },
+        {
+          "url": "https://github.com/quintindunn/MinecraftSpigotQuickServe/blob/main/marketplace/picsum_723_1920_1080.jpg?raw=true",
+          "sha256": ""
+        },
+        {
+          "url": "https://github.com/quintindunn/MinecraftSpigotQuickServe/blob/main/marketplace/picsum_961_1920_1080.jpg?raw=true",
+          "sha256": ""
+        }
       ],
       "image-carousel-hashes": [
 
