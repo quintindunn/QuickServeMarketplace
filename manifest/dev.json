@@ -32,7 +32,7 @@
         }
       ],
       "title": "Minecraft Spigot Server Generator",
-      "description": "Create Minecraft Spigot servers with one click!",
+      "description": "Minecraft Spigot Server Generator is an official module for QuickServe. This module grants users the ability to generate Minecraft Spigot servers, and install their own plugins with the click of a button! This module supports Minecraft versions 1.8 to present day.",
       "issues-link": "https://github.com/quintindunn/minecraftSpigotQuickServe/issues",
       "license-link": "https://raw.githubusercontent.com/quintindunn/MinecraftSpigotQuickServe/refs/heads/main/LICENSE.md"
     },
