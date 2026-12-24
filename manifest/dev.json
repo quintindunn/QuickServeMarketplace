@@ -4,23 +4,23 @@
       "image-carousel-sources": [
         {
           "url": "https://raw.githubusercontent.com/quintindunn/MinecraftSpigotQuickServe/main/marketplace/picsum_188_1920_1080.jpg.jpg",
-          "sha256": ""
+          "sha256": "0a418dadbeab06fb3b50b39db0d79ed760904bfebf24ed145371e6d9db4af377"
         },
         {
           "url": "https://raw.githubusercontent.com/quintindunn/MinecraftSpigotQuickServe/main/marketplace/picsum_256_1920_1080.jpg",
-          "sha256": ""
+          "sha256": "40c059312ed07ebf022438c2e71ce0505c3f2d0f797b1b8698bac1a115f52406"
         },
         {
           "url": "https://raw.githubusercontent.com/quintindunn/MinecraftSpigotQuickServe/main/marketplace/picsum_34_1920_1080.jpg",
-          "sha256": ""
+          "sha256": "25fa6419cf985e43c1b014384ac17f96ecdd6351bd0368200b23afa7f54b995f"
         },
         {
           "url": "https://raw.githubusercontent.com/quintindunn/MinecraftSpigotQuickServe/main/marketplace/picsum_723_1920_1080.jpg",
-          "sha256": ""
+          "sha256": "ce677d0b364467df097787229b2b4e405533b9cde1bbd844d8a97971b69f020e"
         },
         {
           "url": "https://raw.githubusercontent.com/quintindunn/MinecraftSpigotQuickServe/main/marketplace/picsum_961_1920_1080.jpg",
-          "sha256": ""
+          "sha256": "7e34f4957cf38009d145de84e5470ef96521aa2eb078f873b50bf40a511383da"
         }
       ],
       "tags": ["minecraft", "modded", "spigot"],
